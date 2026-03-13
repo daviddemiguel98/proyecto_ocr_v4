@@ -1,0 +1,1 @@
+Un proyecto para desplegar una API que usa el OCR de FireRed de HuggingFace
